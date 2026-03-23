@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm Vaibhav 👋
 
-<!--
-**VRD-07/VRD-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year CS student | Full-Stack Dev | Hackathon Builder
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Projects
+- **Arduino 3D Simulator** — Open-source Tinkercad alternative with Three.js
+- **Dirghayu** — NCD disease prevention health ecosystem
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
